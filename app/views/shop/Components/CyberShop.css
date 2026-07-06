@@ -1,0 +1,49 @@
+.cyber-shop-shell {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(0, 248, 248, 0.08), transparent 30%),
+    radial-gradient(circle at top right, rgba(169, 0, 169, 0.08), transparent 26%),
+    #f8f9ff;
+}
+
+.cyber-glass {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.ghost-outline-fuchsia {
+  border: 1px solid rgba(169, 0, 169, 0.15);
+}
+
+.ghost-outline-cyan {
+  border: 1px solid rgba(0, 248, 248, 0.15);
+}
+
+.cyber-transition {
+  transition: all 200ms cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.cyber-grid {
+  background-image:
+    linear-gradient(rgba(11, 28, 48, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(11, 28, 48, 0.025) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.cyber-card-glow {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.55), rgba(0, 248, 248, 0.06)),
+    radial-gradient(circle at 18% 18%, rgba(169, 0, 169, 0.08), transparent 45%);
+}
+
+.cyber-footer {
+  background:
+    radial-gradient(circle at top, rgba(0, 248, 248, 0.08), transparent 24rem),
+    #0b1c30;
+}
+
+.cyber-search::placeholder,
+.newsletter-input::placeholder {
+  color: rgba(71, 85, 105, 0.6);
+}
